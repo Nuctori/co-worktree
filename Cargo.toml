@@ -11,7 +11,7 @@ winfsp-sys = { path = "third_party/winfsp-sys" }
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/co-worktree/co-worktree"
 # 1.87: the Windows backend depends on winfsp (edition 2024, MSRV 1.87).
 rust-version = "1.87"

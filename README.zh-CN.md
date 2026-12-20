@@ -144,6 +144,6 @@ cargo clippy --workspace --all-targets -- -D warnings
 
 ## License
 
-MIT；Windows 后端通过 GPL-3.0 的 `winfsp`/`winfsp-sys` 绑定链接 WinFsp。WinFsp 本体为
-GPLv3 + FLOSS 例外（允许 FLOSS 项目链接其 DLL），本项目的 MIT 许可不受影响；绑定层代码
+MITNC-1.0；Windows 后端通过 GPL-3.0 的 `winfsp`/`winfsp-sys` 绑定链接 WinFsp。WinFsp 本体为
+GPLv3 + FLOSS 例外（允许 FLOSS 项目链接其 DLL），本项目的 MITNC-1.0 许可不受影响；绑定层代码
 随 Windows 二进制以 GPL-3.0 分发。

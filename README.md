@@ -231,8 +231,8 @@ every push.
 
 ## License
 
-MIT. The Windows backend links WinFsp through the GPL-3.0
+MITNC-1.0. The Windows backend links WinFsp through the GPL-3.0
 `winfsp`/`winfsp-sys` bindings. WinFsp itself is GPLv3 with a FLOSS exception
-(explicitly permitting FLOSS projects to link its DLL), so this project's MIT
+(explicitly permitting FLOSS projects to link its DLL), so this project's MITNC-1.0
 license is unaffected; the binding layer ships with the Windows binary under
 GPL-3.0.

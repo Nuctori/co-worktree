@@ -3,7 +3,7 @@ name = "cowt-core"
 description = "Core engine for co-worktree: manifest, diff and three-way merge. Platform independent."
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 rust-version.workspace = true
 
 [dependencies]
